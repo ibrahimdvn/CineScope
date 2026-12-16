@@ -1,28 +1,28 @@
 CineScope 🎬
 
-CineScope, kullanıcıların film ve dizileri keşfedebildiği, takip edebildiği ve diğer sinemaseverlerle etkileşim kurabildiği modern bir sosyal platformdur.
+CineScope is a modern social platform where users can discover and follow movies and TV shows, and interact with other movie lovers.
 
-Platform, popüler ve güncel yapımları keşfetmenin yanı sıra kullanıcıların kendi film zevklerini paylaşabilecekleri sosyal bir ortam sunar.
+In addition to helping users discover popular and current releases, the platform offers a social environment where they can share their personal movie preferences.
 
-Karanlık temalı, modern ve kullanıcı dostu arayüzüyle öne çıkan CineScope; film ve dizi arama, favorilere ekleme, puanlama, gönderi paylaşma ve yorum yapma gibi özellikleri tek bir platformda bir araya getirir.
+Standing out with its dark-themed, modern, and user-friendly interface, CineScope brings together features such as searching for movies and TV shows, adding them to favorites, rating them, sharing posts, and leaving comments—all on a single platform.
 
-✨ Öne Çıkan Özellikler
+✨ Key Features
 
-Film ve Dizi Keşfi: Popüler, vizyondaki ve güncel yapımları keşfetme.
+Movie and TV Show Discovery: Discover popular, currently in theaters, and new releases.
 
-Akıllı Arama: Film ve diziler arasında kolayca arama yapabilme.
+Smart Search: Easily search through movies and TV shows.
 
-Sosyal Paylaşım: Kullanıcıların film ve diziler hakkında gönderiler paylaşabilmesi.
+Social Sharing: Users can share posts about movies and TV shows.
 
-Etkileşim: Gönderileri beğenme, yorum yapma ve diğer kullanıcılarla iletişim kurma.
+Interaction: Like posts, leave comments, and connect with other users.
 
-Puanlama Sistemi: Yapımlara yıldız vererek değerlendirme yapabilme.
+Rating System: Rate productions by assigning stars.
 
-Favoriler: Beğenilen film ve dizileri kişisel listelere ekleyebilme.
+Favorites: Add favorite movies and TV shows to personal lists.
 
-Bildirimler: Gönderilere gelen beğeni ve yorumlardan haberdar olma.
+Notifications: Get notified of likes and comments on posts.
 
-Kullanıcı Profilleri: Kullanıcıların paylaşımlarını ve favorilerini görüntüleyebilme.
+User Profiles: View users’ posts and favorites.
 
 ---
 
