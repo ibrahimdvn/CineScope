@@ -5,6 +5,8 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 
 class ProfileController extends Controller
 {
@@ -42,9 +44,16 @@ class ProfileController extends Controller
         $user->email = $request->email;
         $user->bio = $request->bio;
 
+        $previousAvatar = $user->avatar;
         if ($request->hasFile('avatar')) {
-            $avatarName = time() . '.' . $request->avatar->extension();  
-            $request->avatar->move(public_path('avatars'), $avatarName);
+            $avatar = $request->file('avatar');
+            $avatarName = Str::uuid() . '.' . $avatar->extension();
+            $storedAvatar = $avatar->storeAs('', $avatarName, 'avatars');
+
+            if (!$storedAvatar) {
+                throw new \RuntimeException('Profil fotoğrafı kaydedilemedi.');
+            }
+
             $user->avatar = $avatarName;
         }
 
@@ -53,6 +62,10 @@ class ProfileController extends Controller
         }
 
         $user->save();
+
+        if ($request->hasFile('avatar') && $previousAvatar) {
+            Storage::disk('avatars')->delete($previousAvatar);
+        }
 
         return redirect()->route('profile.index')->with('success', 'Profil bilgileriniz başarıyla güncellendi.');
     }
